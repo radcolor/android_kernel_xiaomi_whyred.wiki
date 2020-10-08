@@ -19,7 +19,7 @@ Another way to flash is by having root access directly from the userspace. This 
 
 1. Root your phone if you haven't already done so.
 2. Install one of the following
-    *  [TweaksKM](https://github.com/theradcolor/TweaksKM). This app is made specifically for rooted whyred devices only! (Free)
+    *  [TweaksKM](https://github.com/theradcolor/TweaksKM). (Free)*This app is made specifically for rooted whyred devices only!*
     *  [Flashify](https://play.google.com/store/apps/details?id=com.cgollner.flashify&hl=en&gl=US) (Free)
     *  [FKM](https://play.google.com/store/apps/details?id=com.franco.kernel&hl=de) (Paid app)
 3. These apps make a short script and executes it. It is almost the same process as manually flashing, but here the process is 'automatically' done for you.
