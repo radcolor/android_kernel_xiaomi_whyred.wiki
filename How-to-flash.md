@@ -25,8 +25,8 @@ Another way to flash is by having root access directly from the userspace. This 
 3. These apps make a short script and executes it. It is almost the same process as manually flashing, but here the process is 'automatically' done for you.
 
 *  Franco Kernel Manager (FKM):
-    *  Tap on the burger menu.
-    *  Choose Flasher.
+    *  Tap on the burger menu at the bottom right corner.
+    *  Choose 'Flasher'.
     *  Tap on the 'Manual Flash' button.
     *  Select the downloaded kernel zip.
     *  Tap either on 'Just Flash' or 'Reboot after flashing'.
