@@ -19,18 +19,9 @@ Another way to flash is by having root access directly from the userspace. This 
 
 1. Root your phone if you haven't already done so.
 2. Install one of the following
-    *  [TweaksKM](https://github.com/theradcolor/TweaksKM). (Free)*This app is made specifically for rooted whyred devices only!*
     *  [Flashify](https://play.google.com/store/apps/details?id=com.cgollner.flashify&hl=en&gl=US) (Free)
     *  [FKM](https://play.google.com/store/apps/details?id=com.franco.kernel&hl=de) (Paid app)
 3. These apps make a short script and executes it. It is almost the same process as manually flashing, but here the process is 'automatically' done for you.
-
-*  Franco Kernel Manager (FKM):
-    *  Tap on the burger menu at the bottom right corner.
-    *  Choose 'Flasher'.
-    *  Tap on the 'Manual Flash' button.
-    *  Select the downloaded kernel zip.
-    *  Tap either on 'Just Flash' or 'Reboot after flashing'.
-    *  Reboot if you tapped on 'Just Flash'. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic. The same happens if you tap on 'Reboot after flashing'.
 
 *  Flashify:
     *  Tap on 'Zip file'.
@@ -38,6 +29,14 @@ Another way to flash is by having root access directly from the userspace. This 
     *  Select the downloaded kernel zip.
     *  Select 'TWRP or Philz', 'Wipe cache', 'Wipe dalvik' and tap 'Yup!'.
     *  Select 'Use provided'. 'Copy first' also works.
-    *  Tap on 'Reboot now'. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic. 
+    *  Tap on 'Reboot now'. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic.
+ 
+*  Franco Kernel Manager (FKM):
+    *  Tap on the burger menu at the bottom right corner.
+    *  Choose 'Flasher'.
+    *  Tap on the 'Manual Flash' button.
+    *  Select the downloaded kernel zip.
+    *  Tap either on 'Just Flash' or 'Reboot after flashing'.
+    *  Reboot if you tapped on 'Just Flash'. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic. The same happens if you tap on 'Reboot after flashing'.
 
 Thus, thou hast successfully installed Radkernel for thine Redmi Note 5 Pro.
