@@ -1,4 +1,4 @@
-<h2>Whyred Kernel Wiki</h2>
+**Whyred Kernel Wiki**
 
 
 [What is a kernel?](https://github.com/theradcolor/android_kernel_xiaomi_whyred/wiki/What-is-a-kernel%3F)
