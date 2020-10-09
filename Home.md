@@ -13,8 +13,6 @@
 
 - If you are a beginner in kernel tinkering and want to build your own custom kernel for whyred, read [this](https://github.com/theradcolor/android_kernel_xiaomi_whyred/wiki/How-to-Build).
 
-- If you're a pro in kernel building/tweaking, then **gtfo**. Why the hekk you even here, huh?
-
-- If you're having problems with the custom kernel, read the info at [Troubleshooting and FAQs](https://github.com/theradcolor/android_kernel_xiaomi_whyred/wiki/Troubleshooting-and-FAQs)
+- If you're having problems with the custom kernel, read the info at [Troubleshooting and FAQs](https://github.com/theradcolor/android_kernel_xiaomi_whyred/wiki/Troubleshooting-and-FAQs).
 
 Well that's it! If you have any additions or alterations to add to the wiki, feel free to revise and show what changes we should make. We hope we've helped you to understand what this custom kernel does and if it's something for you. Látom 🙏🏽🔥.
