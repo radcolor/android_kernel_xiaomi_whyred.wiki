@@ -25,19 +25,19 @@ Another way to flash is by having root access directly from the userspace. This 
 3. These apps make a short script and executes it. It is almost the same process as manually flashing, but here the process is 'automatically' done for you.
 
 *  Flashify:
-    *  Tap on 'Zip file'.
-    *  Tap on 'Choose a file'.
+    *  Tap on `Zip file`.
+    *  Tap on `Choose a file`.
     *  Select the downloaded kernel zip.
-    *  Select 'TWRP or Philz', 'Wipe cache', 'Wipe dalvik' and tap 'Yup!'.
-    *  Select 'Use provided'. 'Copy first' also works.
-    *  Tap on 'Reboot now'. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic.
+    *  Select `TWRP or Philz`, `Wipe cache`, `Wipe dalvik` and tap `Yup!`.
+    *  Select `Use provided`. `Copy first` also works.
+    *  Tap on `Reboot now`. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic.
  
 *  Franco Kernel Manager (FKM):
     *  Tap on the burger menu at the bottom right corner.
-    *  Choose 'Flasher'.
-    *  Tap on the 'Manual Flash' button.
+    *  Choose `Flasher`.
+    *  Tap on the `Manual Flash` button.
     *  Select the downloaded kernel zip.
-    *  Tap either on 'Just Flash' or 'Reboot after flashing'.
-    *  Reboot if you tapped on 'Just Flash'. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic. The same happens if you tap on 'Reboot after flashing'.
+    *  Tap either on `Just Flash` or `Reboot after flashing`.
+    *  Reboot if you tapped on `Just Flash`. This will take you to your recovery image. Do not do anything and wait patiently, this process is fully automatic. The same happens if you tap on `Reboot after flashing`.
 
 Thus, thou hath successfully installed custom kernel for thine Redmi Note 5 Pro.
