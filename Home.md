@@ -1,4 +1,4 @@
-# Welcome to the android_kernel_xiaomi_whyred wiki!
+# Welcome to the Radkernel for whyred wiki!
 
 ![Radkernel Banner](https://telegra.ph/file/1d82345ea52d1bfb6bd15.png)
 
