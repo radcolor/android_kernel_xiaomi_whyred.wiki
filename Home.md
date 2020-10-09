@@ -17,4 +17,4 @@
 
 - If you're having problems with the custom kernel, read the info at [Troubleshooting and FAQs](https://github.com/theradcolor/android_kernel_xiaomi_whyred/wiki/Troubleshooting-and-FAQs)
 
-Well that's it! If you have any additions to add, feel free to revise and show what changes we should make. We hope we've helped you to understand what this custom kernel does and if it's something for you. Látom 🙏🏽🔥.
+Well that's it! If you have any additions or alterations to add to the wiki, feel free to revise and show what changes we should make. We hope we've helped you to understand what this custom kernel does and if it's something for you. Látom 🙏🏽🔥.
